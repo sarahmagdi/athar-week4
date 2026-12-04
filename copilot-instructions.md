@@ -1,5 +1,0 @@
-- Use Python 3.11+ and the standard library only (pytest is allowed for tests).
-- Run: `python shipping.py orders.csv`. Test: `python -m pytest`.
-- Use Decimal for money and weight; never float.
-- Read and write files as UTF-8 (read CSV with utf-8-sig).
-- Ask before changing SPEC.md or the tests.
